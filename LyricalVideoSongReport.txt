@@ -1,0 +1,36 @@
+Report created: 
+	5/11/2026	12:26:31 PM
+
+Project name: LyricalVideoSong.aep
+
+Source files collected to: 
+	C:\Users\sagar\Desktop\Story\LyricalVideoSong folder
+
+Source files collected: All
+
+Collected comps:  
+	Comp 1
+	Rock_bells
+	Rock_DwayneRockJohnson
+	Stone-01
+	Stone-02
+	
+Number of collected files:  6
+
+Size of collected files:  3.5 MB
+
+Collected source files: 
+	C:\Users\sagar\Desktop\Story\asset\asset1\colour palette  ♡  O32.jpg
+	C:\Users\sagar\Desktop\Story\asset\asset1\Rock_bells.ai
+	C:\Users\sagar\Desktop\Story\asset\asset1\Rock_DwayneRockJohnson.ai
+	C:\Users\sagar\Desktop\Story\asset\asset1\Stone-01.ai
+	C:\Users\sagar\Desktop\Story\asset\asset1\Stone-02.ai
+	C:\Users\sagar\Desktop\Story\asset\asset1\y2mate.com - Bobby Helms  Jingle Bell Rock Lyrics.mp3
+	
+Rendering plug-ins:
+	Classic 3D
+	
+Layer:  Text Layer
+	External dependencies:  
+		Font family: “Freestyle Script”, Font style: “Regular”
+
